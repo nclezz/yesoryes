@@ -49,7 +49,7 @@ position:relative;
 
 .estrellas{
 position:fixed;
-color:red;
+color:yellow;
 font-size:20px;
 animation:caer 4s linear infinite;
 }
@@ -82,18 +82,18 @@ boton.style.left=Math.random()*window.innerWidth+"px";
 boton.style.top=Math.random()*window.innerHeight+"px";
 }
 
-setInterval(crearCorazon,300);
+setInterval(crearCEstrellas,300);
 
-function crearCorazon(){
+function crearEstrellas(){
 let corazon = document.createElement("div");
-corazon.classList.add("corazon");
-corazon.innerHTML="⭐";
-corazon.style.left=Math.random()*100+"vw";
+estrellas.classList.add("corazon");
+estrellas.innerHTML="⭐";
+estrellas.style.left=Math.random()*100+"vw";
 
-document.body.appendChild(corazon);
+document.body.appendChild(estrellas);
 
 setTimeout(()=>{
-corazon.remove();
+estrellas.remove();
 },4000);
 }
 
@@ -101,3 +101,4 @@ corazon.remove();
 
 </body>
 </html>
+
